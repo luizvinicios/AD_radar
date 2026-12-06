@@ -1,0 +1,12 @@
+# Real AD snapshots and reports (never commit real environment data)
+output/
+data/
+*.local.json
+config/exceptions.json
+config/radar.config.json
+
+# OS / Editor artifacts
+.DS_Store
+Thumbs.db
+*.swp
+.vscode/

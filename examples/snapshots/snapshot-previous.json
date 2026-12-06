@@ -1,0 +1,130 @@
+{
+  "SchemaVersion": "1.0",
+  "CollectedAtUtc": "2026-11-29T21:00:00Z",
+  "Domain": "corp.exemplo.local",
+  "CollectorIdentity": "CORP\\auditor.ro",
+  "CollectionScope": {
+    "DirectMembersOnly": true,
+    "LastLogonAttribute": "LastLogonDate (lastLogonTimestamp, aproximado)",
+    "TargetGroups": [
+      "Domain Admins",
+      "Enterprise Admins",
+      "Schema Admins",
+      "Administrators",
+      "Account Operators",
+      "Backup Operators"
+    ]
+  },
+  "UsersCollectionStatus": "Collected",
+  "Users": [
+    {
+      "ObjectGUID": "11111111-1111-1111-1111-111111111101",
+      "ObjectSID": "S-1-5-21-1000000001-2000000002-3000000003-1101",
+      "SamAccountName": "maria.silva",
+      "DisplayName": "Maria Silva",
+      "UserPrincipalName": "maria.silva@corp.exemplo.local",
+      "Enabled": true,
+      "LastLogonDateUtc": "2026-11-28T16:10:00Z",
+      "WhenCreatedUtc": "2022-05-10T10:00:00Z",
+      "PasswordNeverExpires": false,
+      "DistinguishedName": "CN=Maria Silva,OU=Usuarios,DC=corp,DC=exemplo,DC=local"
+    }
+  ],
+  "PrivilegedGroups": [
+    {
+      "Name": "Domain Admins",
+      "ObjectSID": "S-1-5-21-1000000001-2000000002-3000000003-512",
+      "ObjectGUID": "aaaaaaaa-aaaa-aaaa-aaaa-aaaaaaaaa512",
+      "Status": "Collected",
+      "ErrorMessage": null,
+      "Members": [
+        {
+          "ObjectSID": "S-1-5-21-1000000001-2000000002-3000000003-1001",
+          "ObjectGUID": "22222222-2222-2222-2222-222222221001",
+          "SamAccountName": "adm.ti",
+          "Name": "Admin TI",
+          "ObjectClass": "user"
+        },
+        {
+          "ObjectSID": "S-1-5-21-1000000001-2000000002-3000000003-1002",
+          "ObjectGUID": "22222222-2222-2222-2222-222222221002",
+          "SamAccountName": "adm.infra",
+          "Name": "Admin Infra",
+          "ObjectClass": "user"
+        },
+        {
+          "ObjectSID": "S-1-5-21-1000000001-2000000002-3000000003-1003",
+          "ObjectGUID": "22222222-2222-2222-2222-222222221003",
+          "SamAccountName": "adm.antigo",
+          "Name": "Admin Antigo",
+          "ObjectClass": "user"
+        }
+      ]
+    },
+    {
+      "Name": "Enterprise Admins",
+      "ObjectSID": "S-1-5-21-1000000001-2000000002-3000000003-519",
+      "ObjectGUID": "aaaaaaaa-aaaa-aaaa-aaaa-aaaaaaaaa519",
+      "Status": "Collected",
+      "ErrorMessage": null,
+      "Members": [
+        {
+          "ObjectSID": "S-1-5-21-1000000001-2000000002-3000000003-500",
+          "ObjectGUID": "22222222-2222-2222-2222-222222220500",
+          "SamAccountName": "Administrator",
+          "Name": "Administrator",
+          "ObjectClass": "user"
+        }
+      ]
+    },
+    {
+      "Name": "Schema Admins",
+      "ObjectSID": "S-1-5-21-1000000001-2000000002-3000000003-518",
+      "ObjectGUID": "aaaaaaaa-aaaa-aaaa-aaaa-aaaaaaaaa518",
+      "Status": "Collected",
+      "ErrorMessage": null,
+      "Members": []
+    },
+    {
+      "Name": "Administrators",
+      "ObjectSID": "S-1-5-32-544",
+      "ObjectGUID": "aaaaaaaa-aaaa-aaaa-aaaa-aaaaaaaaa544",
+      "Status": "Collected",
+      "ErrorMessage": null,
+      "Members": [
+        {
+          "ObjectSID": "S-1-5-21-1000000001-2000000002-3000000003-512",
+          "ObjectGUID": "aaaaaaaa-aaaa-aaaa-aaaa-aaaaaaaaa512",
+          "SamAccountName": "Domain Admins",
+          "Name": "Domain Admins",
+          "ObjectClass": "group"
+        }
+      ]
+    },
+    {
+      "Name": "Account Operators",
+      "ObjectSID": "S-1-5-32-548",
+      "ObjectGUID": "aaaaaaaa-aaaa-aaaa-aaaa-aaaaaaaaa548",
+      "Status": "Collected",
+      "ErrorMessage": null,
+      "Members": []
+    },
+    {
+      "Name": "Backup Operators",
+      "ObjectSID": "S-1-5-32-551",
+      "ObjectGUID": "aaaaaaaa-aaaa-aaaa-aaaa-aaaaaaaaa551",
+      "Status": "Collected",
+      "ErrorMessage": null,
+      "Members": [
+        {
+          "ObjectSID": "S-1-5-21-1000000001-2000000002-3000000003-1105",
+          "ObjectGUID": "11111111-1111-1111-1111-111111111105",
+          "SamAccountName": "svc_backup_prod",
+          "Name": "Conta Backup Producao",
+          "ObjectClass": "user"
+        }
+      ]
+    }
+  ],
+  "Errors": []
+}

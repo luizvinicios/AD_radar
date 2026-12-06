@@ -1,0 +1,16 @@
+[
+  {
+    "SamAccountName": "svc_backup_prod",
+    "ObjectSID": "S-1-5-21-1000000001-2000000002-3000000003-1105",
+    "Reason": "Conta de serviço legada do sistema de backup corporativo (troca gerenciada via cofre de senhas trimestral).",
+    "ApprovedBy": "Comitê de Segurança / IAM",
+    "ExpiresAt": "2027-06-30"
+  },
+  {
+    "SamAccountName": "svc_erp_integracao",
+    "ObjectSID": "S-1-5-21-1000000001-2000000002-3000000003-1106",
+    "Reason": "Integração temporária com ERP legado durante migração de módulo fiscal.",
+    "ApprovedBy": "Gestão de TI",
+    "ExpiresAt": "2026-06-01"
+  }
+]

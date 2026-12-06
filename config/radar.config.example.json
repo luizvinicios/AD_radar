@@ -1,0 +1,11 @@
+{
+  "InactiveDaysThreshold": 90,
+  "PrivilegedGroups": [
+    "Domain Admins",
+    "Enterprise Admins",
+    "Schema Admins",
+    "Administrators",
+    "Account Operators",
+    "Backup Operators"
+  ]
+}
